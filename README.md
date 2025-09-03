@@ -7,7 +7,7 @@
 <p align="center">
   <!-- Badges: tweak links/text as you like -->
   <a href="mailto:michaelmozo2003.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-informational?logo=gmail"></a>
-  <a href="https://michaelmozo.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-Portfolio-success?logo=vercel"></a>
+  <a href="https://michaelmozo.github.io"></a>
 </p>
 
 ## 📖 Overview
